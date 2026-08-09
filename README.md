@@ -1,40 +1,63 @@
-# 👩🏻‍💻 Daniel Angelo
+# Daniel Angelo
 
-> FullStack | Developer
+### Full Stack Developer
 
-Sou o Daniel e gosto de fazer projetos avançados com uma boa longevidade, se quiser saber mais sobre, visite meu [Portfólio](https://dnzxdev.vercel.app)!
+Construo aplicações web modernas, escaláveis e orientadas a produto.
 
----
+Meu foco está em desenvolver sistemas com **boa arquitetura, performance, manutenção e longevidade**, transformando ideias em produtos digitais completos.
 
-## Stack
-
-<p align="left">
-  <img src="https://cdn.simpleicons.org/typescript/ffffff" height="28" />
-  <img src="https://cdn.simpleicons.org/javascript/ffffff" height="28" />
-  <img src="https://cdn.simpleicons.org/react/ffffff" height="28" />
-  <img src="https://cdn.simpleicons.org/nextdotjs/ffffff" height="28" />
-  <img src="https://cdn.simpleicons.org/express/ffffff" height="28" />
-  <img src="https://cdn.simpleicons.org/nestjs/ffffff" height="28" />
-  <img src="https://cdn.simpleicons.org/tailwindcss/ffffff" height="26" />
-  <img src="https://cdn.simpleicons.org/css/ffffff" height="26" />
-  <img src="https://cdn.simpleicons.org/styledcomponents/ffffff" height="26" />
-  <img src="https://cdn.simpleicons.org/mysql/ffffff" height="26" />
-  <img src="https://cdn.simpleicons.org/supabase/ffffff" height="26" />
-  <img src="https://cdn.simpleicons.org/postgresql/ffffff" height="26" />
-  <img src="https://cdn.simpleicons.org/graphql/ffffff" height="26" />
-  <img src="https://cdn.simpleicons.org/python/ffffff" height="26" />
-  <img src="https://cdn.simpleicons.org/lua/ffffff" height="26" />
-  <img src="https://cdn.simpleicons.org/pm2/ffffff" height="26" />
-  <img src="https://cdn.simpleicons.org/vercel/ffffff" height="26" />
-  <img src="https://cdn.simpleicons.org/nginx/ffffff" height="26" />
+<p>
+  <a href="https://dnzxdev.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
 </p>
 
 ---
 
-## Estatísticas
+## About
+
+* Desenvolvimento de aplicações **Full Stack**
+* Arquitetura e desenvolvimento de **APIs**
+* Interfaces modernas e responsivas
+* Sistemas escaláveis e orientados a performance
+* Integrações com bancos de dados e serviços externos
+* Desenvolvimento de produtos digitais do zero ao deploy
+
+---
+
+## Technology
+
+### Frontend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,css" />
+</p>
+
+### Backend & Data
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,mysql,postgres,supabase,graphql,python" />
+</p>
+
+### Infrastructure
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nginx,vercel" />
+</p>
+
+---
+
+## GitHub
 
 <p align="center">
-  <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com?user=DnDev77&theme=gotham&border_radius=15&hide_border=true&locale=pt_BR&mode=weekly" />
-  </a>
+  <img
+    src="https://streak-stats.demolab.com?user=DnDev77&theme=transparent&border_radius=12&hide_border=true&locale=pt_BR"
+    height="170"
+  />
+</p>
+
+---
+
+<p align="center">
+  <sub>Building software with purpose, performance and longevity.</sub>
 </p>
