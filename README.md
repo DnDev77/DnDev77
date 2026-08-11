@@ -42,7 +42,7 @@ Meu foco está em desenvolver sistemas com **boa arquitetura, performance, manut
 ### Infrastructure
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nginx,vercel" />
+  <img src="https://skillicons.dev/icons?i=nginx,vercel,docker" />
 </p>
 
 ---
