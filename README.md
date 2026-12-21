@@ -36,7 +36,7 @@ Meu foco está em desenvolver sistemas com **boa arquitetura, performance, manut
 ### Backend & Data
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,mysql,postgres,supabase,graphql,python,go" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,mysql,postgres,supabase,graphql,python,go,java" />
 </p>
 
 ### Infrastructure
